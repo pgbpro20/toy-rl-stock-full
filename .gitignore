@@ -1,0 +1,7 @@
+*.csv
+saves
+res
+runs\
+.idea\
+config.bat
+node_modules
